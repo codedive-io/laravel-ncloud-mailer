@@ -1,0 +1,38 @@
+{
+  "name": "codedive-io/laravel-ncloud-mail-driver",
+  "description": "네이버 Ncloud 의 Cloud Outbound Mailer 를 사용하는 Laravel mail driver",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "foxtrot",
+      "email": "foxtrot@codedive.io"
+    }
+  ],
+  "require": {
+    "php": "^8.1",
+    "laravel/framework": "^12.0",
+    "codedive-io/laravel-ncloud-sdk": "^1.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.3",
+    "orchestra/testbench": "^10.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "Codedive\\LaravelNcloudMailDriver\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Codedive\\LaravelNcloudMailDriver\\Tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "laravel": {
+      "providers": [
+        "Codedive\\LaravelNcloudMailDriver\\NcloudMailDriverServiceProvider"
+      ]
+    }
+  }
+}
