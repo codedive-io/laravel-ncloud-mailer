@@ -10,14 +10,26 @@
     }
   ],
   "require": {
-    "php": "^8.1",
-    "laravel/framework": "^12.0",
+    "php": "^8.2",
+    "laravel/framework": "^12.0|^13.0",
     "codedive-io/laravel-ncloud-sdk": "^1.0"
   },
   "require-dev": {
-    "phpunit/phpunit": "^12.3",
-    "orchestra/testbench": "^10.6"
+    "phpunit/phpunit": "^12.5.8|^13.0",
+    "orchestra/testbench": "^10.6|^11.0"
   },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../laravel-ncloud-sdk",
+      "options": {
+        "symlink": false,
+        "versions": {
+          "codedive-io/laravel-ncloud-sdk": "1.0.0"
+        }
+      }
+    }
+  ],
   "autoload": {
     "psr-4": {
       "Codedive\\LaravelNcloudMailDriver\\": "src/"

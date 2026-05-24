@@ -10,7 +10,9 @@ use Throwable;
 
 /**
  * 이메일 발송이 잘 되는지 테스트
+ * @group integration
  */
+#[\PHPUnit\Framework\Attributes\Group('integration')]
 class SendEmailTest extends TestCase
 {
     /**
